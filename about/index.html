@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Plainly Sourced | Plainly Sourced</title>
+  <meta name="description" content="Plainly Sourced publishes plain-English guides to everyday choices in Australia, with prices dated and sources linked. How we write, how we are paid and what we are not.">
+  <meta name="theme-color" content="#12261f">
+  <link rel="canonical" href="https://plainlysourced.com/about/">
+  <link rel="icon" href="https://plainlysourced.com/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="https://plainlysourced.com/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="https://plainlysourced.com/apple-touch-icon.png" sizes="180x180">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plainly Sourced">
+  <meta property="og:title" content="About Plainly Sourced | Plainly Sourced">
+  <meta property="og:description" content="Plainly Sourced publishes plain-English guides to everyday choices in Australia, with prices dated and sources linked. How we write, how we are paid and what we are not.">
+  <meta property="og:url" content="https://plainlysourced.com/about/">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:image" content="https://plainlysourced.com/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Plainly Sourced | Plainly Sourced">
+  <meta name="twitter:description" content="Plainly Sourced publishes plain-English guides to everyday choices in Australia, with prices dated and sources linked. How we write, how we are paid and what we are not.">
+  <meta name="twitter:image" content="https://plainlysourced.com/assets/og-default.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://plainlysourced.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://plainlysourced.com/about/"
+        }
+      ]
+    }
+  </script>
+  <style>
+    :root {
+      /* legacy variable names kept so existing rules keep working: --navy = ink, --slate = text ink */
+      --navy: #12261f;
+      --navy-2: #1b3a30;
+      --slate: #1a2421;
+      --accent: #f2b544;
+      --accent-hover: #f7c765;
+      --accent-soft: rgba(242, 181, 68, 0.22);
+      --accent-ink: #6b4200;
+      --link: #0f6b57;
+      --link-hover: #0a4f41;
+      --bg: #faf7f0;
+      --card: #ffffff;
+      --text: #1a2421;
+      --muted: #55625d;
+      --line: #e6e0d2;
+      --hero-text: #f6f3ea;
+      --hero-muted: #c3d0c8;
+      --shadow: 0 8px 24px rgba(18, 38, 31, 0.08);
+      --shadow-hover: 0 16px 36px rgba(18, 38, 31, 0.14);
+      --radius: 12px;
+      --max: 1120px;
+      --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-head: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    /* Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(18, 38, 31, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 1.5rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #fff;
+      font-size: 1.05rem;
+    }
+
+    .logo-mark {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(145deg, #f7c765, #e8a33d);
+      color: var(--navy);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #dbe5de;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--accent-hover);
+    }
+
+    .nav-toggle { display: none; }
+
+    .nav-burger {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      background: transparent;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .nav-burger span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+    }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(900px 420px at 80% 10%, rgba(242, 181, 68, 0.16), transparent 55%),
+        radial-gradient(700px 360px at 10% 90%, rgba(47, 125, 107, 0.22), transparent 50%),
+        linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: var(--hero-text);
+      padding: 6.5rem 0 7rem;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.35rem, 5.2vw, 4.15rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+      max-width: 16ch;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--hero-muted);
+      max-width: 42rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--accent);
+      color: var(--navy);
+      font-weight: 700;
+      padding: 0.9rem 1.35rem;
+      border-radius: 999px;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 24px rgba(242, 181, 68, 0.30);
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Articles */
+    .section {
+      padding: 5.5rem 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .section h2 {
+      font-size: clamp(1.7rem, 3vw, 2.15rem);
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      min-height: 100%;
+    }
+
+    .card:hover,
+    .card:focus-within {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card a {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      padding: 1.45rem 1.4rem 1.3rem;
+      height: 100%;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 0.28rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      letter-spacing: -0.025em;
+      line-height: 1.35;
+    }
+
+    .card .excerpt {
+      color: var(--muted);
+      font-size: 0.96rem;
+      flex: 1;
+    }
+
+    .card .meta {
+      color: #6c7872;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding-top: 0.35rem;
+    }
+
+    /* About */
+    .about {
+      background: #fff;
+      border-block: 1px solid var(--line);
+    }
+
+    .about-inner {
+      max-width: 720px;
+    }
+
+    .about h2 { margin-bottom: 1rem; }
+
+    .about p {
+      color: #2b3a35;
+      font-size: 1.05rem;
+      margin-bottom: 0.9rem;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--navy);
+      color: #c3d0c8;
+      padding: 2.4rem 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer p { font-size: 0.92rem; }
+
+    .footer nav {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .footer a {
+      color: #dbe5de;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .footer a:hover,
+    .footer a:focus-visible { color: var(--accent-hover); }
+
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.35rem;
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.45rem 1.4rem 1.3rem;
+    }
+
+    .faq-item h3 {
+      font-size: 1.08rem;
+      letter-spacing: -0.025em;
+      line-height: 1.35;
+      margin-bottom: 0.7rem;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 680px) {
+      .wrap { width: min(var(--max), calc(100% - 1.6rem)); }
+      .hero { padding: 4.4rem 0 5rem; }
+      .section { padding: 3.75rem 0; }
+      .grid { grid-template-columns: 1fr; }
+      .section-head { flex-direction: column; align-items: start; }
+      .nav-burger { display: flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: rgba(18, 38, 31, 0.98);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 0.5rem 1.25rem 1.1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .nav-links a { display: block; padding: 0.75rem 0; width: 100%; }
+      .nav-toggle:checked ~ .nav-inner .nav-links { display: flex; }
+      .nav { position: sticky; }
+      .nav-inner { position: relative; }
+      .faq-list { grid-template-columns: 1fr; }
+    }
+
+    .page-hero {
+      padding: 3.4rem 0 3.2rem;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+      max-width: 20ch;
+      margin-bottom: 0;
+    }
+
+    .page-hero .lead {
+      color: var(--hero-muted);
+      font-size: 1.05rem;
+      max-width: 40rem;
+      margin-top: 0.85rem;
+      margin-bottom: 0;
+    }
+
+    .legal {
+      background: var(--bg);
+    }
+
+    .legal-inner {
+      max-width: 720px;
+    }
+
+    .legal .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 1.75rem;
+    }
+
+    .legal h2 {
+      font-size: 1.25rem;
+      letter-spacing: -0.03em;
+      margin: 2rem 0 0.7rem;
+    }
+
+    .legal p,
+    .legal li {
+      color: #2b3a35;
+      font-size: 1.02rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .legal ul {
+      margin: 0 0 1rem 1.2rem;
+    }
+
+    .legal a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .legal a:hover,
+    .legal a:focus-visible {
+      color: var(--link-hover);
+    }
+
+    @media (max-width: 680px) {
+      .page-hero { padding: 2.6rem 0 2.4rem; }
+    }
+
+  
+/* PLAINLY-SOURCED-REBRAND v1 */
+    body { font-family: var(--font-body); }
+    .hero h1, .page-hero h1, .section h2, .about h2, .article-body h2, .article-body h3, .legal h2, .logo-text {
+      font-family: var(--font-head);
+    }
+    .hero h1, .page-hero h1 { letter-spacing: -0.02em; font-weight: 700; }
+    .hero h1 { max-width: 20ch; }
+    .page-hero h1 { max-width: 24ch; }
+    .section h2, .about h2, .article-body h2, .legal h2 { letter-spacing: -0.012em; }
+    .hero-kicker { color: var(--accent); }
+
+    /* logo + nav */
+    .logo { gap: 0.6rem; font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
+    .logo .logo-mark { width: 34px; height: 34px; border-radius: 10px; color: var(--navy); }
+    .logo-mark svg { width: 20px; height: 20px; fill: none; stroke: var(--navy); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+    .logo-text span { color: var(--accent); }
+    .nav-links { gap: 1.2rem; }
+    .nav-links a { font-size: 0.9rem; white-space: nowrap; }
+    .nav-links a.active, .nav-links a[aria-current="page"] { color: var(--accent); }
+
+    /* hero extras */
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+    .btn-ghost { background: transparent; color: var(--hero-text); border: 1px solid rgba(255, 255, 255, 0.35); box-shadow: none; }
+    .btn-ghost:hover, .btn-ghost:focus-visible { background: rgba(255, 255, 255, 0.1); color: var(--hero-text); }
+    .crumb { font-size: 0.88rem; color: var(--hero-muted); margin-bottom: 0.9rem; }
+    .crumb a { color: var(--accent); }
+    .crumb a:hover, .crumb a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.4rem; }
+    .chip { border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 999px; padding: 0.35rem 0.85rem; font-size: 0.85rem; color: var(--hero-text); }
+    .chip:hover, .chip:focus-visible { border-color: var(--accent); color: var(--accent); }
+    .page-hero .lead { color: var(--hero-muted); font-size: 1.1rem; max-width: 42rem; margin-top: 1rem; }
+
+    /* category tiles + method blocks */
+    .cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+    .cat-tile { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .cat-tile:hover, .cat-tile:focus-within { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+    .cat-tile a { display: block; padding: 1.3rem 1.3rem 1.2rem; height: 100%; }
+    .cat-tile h3 { font-size: 1.12rem; letter-spacing: -0.01em; margin-bottom: 0.4rem; }
+    .cat-tile p { color: var(--muted); font-size: 0.94rem; }
+    .cat-count { display: inline-block; margin-top: 0.75rem; font-size: 0.8rem; font-weight: 700; color: var(--accent-ink); }
+    .method-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+    .method-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.2rem; }
+    .method-item h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+    .method-item p { color: var(--muted); font-size: 0.94rem; }
+    .note { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 0.9rem 1.1rem; border-radius: 8px; color: var(--text); margin-bottom: 1.6rem; font-size: 0.97rem; }
+    .about-inner h3 { font-size: 1.15rem; margin: 1.6rem 0 0.5rem; }
+    .about-inner ul { margin: 0 0 1rem 1.2rem; color: #2b3a35; }
+    .about-inner li { margin-bottom: 0.4rem; }
+    .about-inner a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+
+    /* footer */
+    .footer-note { flex: 0 0 100%; font-size: 0.84rem; color: #aebdb4; padding-top: 1rem; margin-top: 0.4rem; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+
+    @media (max-width: 900px) { .cat-grid { grid-template-columns: 1fr 1fr; } .method-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 680px) { .cat-grid, .method-grid { grid-template-columns: 1fr; } .nav-links a { white-space: normal; } }
+  </style>
+  <meta name="commission-factory-verification" content="f999d80501b5400bade6fe8ea253ae03" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LED67VGNHN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LED67VGNHN');
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (!a || !a.href) return;
+      var host;
+      try { host = new URL(a.href, window.location.href).hostname; } catch (err) { return; }
+      var affiliateHosts = ['awin1.com', 'cfjump.com'];
+      var isAff = affiliateHosts.some(function (d) {
+        return host === d || host.endsWith('.' + d);
+      });
+      if (!isAff) return;
+      gtag('event', 'affiliate_click', {
+        link_url: a.href,
+        link_domain: host,
+        transport_type: 'beacon'
+      });
+    }, true);
+  </script>
+  </head>
+<body>
+  <header class="nav">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+    <div class="wrap nav-inner">
+      <a class="logo" href="/" aria-label="Plainly Sourced home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="logo-text">Plainly <span>Sourced</span></span></a>
+      <label class="nav-burger" for="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="/travel/">Travel</a></li>
+        <li><a href="/tech-mobile/">Tech &amp; Mobile</a></li>
+        <li><a href="/energy-power/">Energy &amp; Power</a></li>
+        <li><a href="/insurance/">Insurance</a></li>
+        <li><a href="/food-lifestyle/">Food &amp; Lifestyle</a></li>
+        <li><a href="/it-careers/">IT Careers</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero page-hero">
+    <div class="wrap">
+      <h1>About Plainly Sourced</h1>
+      <p class="lead">Dated, sourced guides for everyday choices in Australia.</p>
+    </div>
+  </section>
+
+  <section class="section legal">
+    <div class="wrap legal-inner">
+      <p class="updated">Last updated 27 November 2026</p>
+      <p>Plainly Sourced is an Australian guide site. We write about the everyday decisions that come with a phone plan, a power bill, a trip overseas, an insurance policy or a laptop for study, and we try to make them easier to read.</p>
+
+      <h2>What we cover</h2>
+      <ul>
+        <li><a href="/travel/">Travel &amp; eSIMs</a>: travel eSIMs and roaming for the places Australians visit.</li>
+        <li><a href="/tech-mobile/">Tech &amp; Mobile</a>: prepaid mobile plans and refurbished laptops.</li>
+        <li><a href="/energy-power/">Energy &amp; Power</a>: electricity plans, solar, batteries and portable power.</li>
+        <li><a href="/insurance/">Insurance</a>: pet, health, landlord, car and income protection.</li>
+        <li><a href="/food-lifestyle/">Food &amp; Lifestyle</a>: meal kits and everyday subscriptions.</li>
+        <li><a href="/it-careers/">IT Careers</a>: certification costs and visa-to-job guides, where the site started.</li>
+      </ul>
+
+      <h2 id="how-we-work">How we write our guides</h2>
+      <ul>
+        <li><strong>Dated.</strong> Prices and terms show the date we checked them. If a guide is old, the date tells you.</li>
+        <li><strong>Sourced.</strong> We link to the provider's own page or an official source for the facts we rely on.</li>
+        <li><strong>Plain English.</strong> We explain terms such as excess, waiting period or exit fee where they matter.</li>
+        <li><strong>Updated.</strong> When a price or rule changes, we update the guide and its date.</li>
+      </ul>
+
+      <h2>How we are paid</h2>
+      <p>Some links in our guides are affiliate links. If you buy or sign up through one, we may earn a commission at no extra cost to you. It does not change the price you see. Guides with affiliate links say so near the top. Read the full <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+
+      <h2>What we are not</h2>
+      <p>We are not a financial adviser, insurance broker, energy retailer or licensed provider of any kind. Our insurance, energy and finance guides are general information only and do not take your personal circumstances into account. We do not compare every provider on the market. Read the provider's own terms, and get advice if you need it, before you decide.</p>
+
+      <h2>Where the site came from</h2>
+      <p>Plainly Sourced was called IT Career AU and was published at itcareerau.com. We changed the name and the web address because the site now covers more than IT careers. Old links redirect to the matching page here.</p>
+
+      <h2>Corrections and contact</h2>
+      <p>If something in a guide is out of date or wrong, email <a href="mailto:privacy@plainlysourced.com">privacy@plainlysourced.com</a> with the page address and we will check it. Our <a href="/privacy/">privacy policy</a> explains how we handle personal information.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Plainly Sourced</p>
+      <nav aria-label="Footer">
+        <a href="/articles/">All guides</a>
+        <a href="/about/">About</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/affiliate-disclosure/">Affiliate disclosure</a>
+      </nav>
+      <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly IT Career AU.</p>
+    </div>
+  </footer>
+</body>
+</html>
