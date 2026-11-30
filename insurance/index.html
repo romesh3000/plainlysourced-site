@@ -82,25 +82,25 @@
               "@type": "ListItem",
               "position": 1,
               "url": "https://plainlysourced.com/articles/landlord-insurance-comparison.html",
-              "name": "Landlord Insurance Comparison: How to Compare Policies in Australia (2026)"
+              "name": "Landlord Insurance Comparison: How to Compare Policies in Australia"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "url": "https://plainlysourced.com/articles/health-insurance-comparison.html",
-              "name": "Health Insurance Comparison for Visa Holders and IT Workers in Australia (2026)"
+              "name": "Health Insurance Comparison for Visa Holders and IT Workers in Australia"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "url": "https://plainlysourced.com/articles/pet-insurance-comparison.html",
-              "name": "Pet Insurance Comparison for Australian Renters (2026): Cover Types, Waiting Periods and Real Out-of-Pocket Costs"
+              "name": "Pet Insurance Comparison for Australian Renters: Cover Types, Waiting Periods and Out-of-Pocket Costs"
             },
             {
               "@type": "ListItem",
               "position": 4,
               "url": "https://plainlysourced.com/articles/compare-car-insurance-victoria.html",
-              "name": "Compare Car Insurance in Victoria (2026): A Guide for Young Drivers, P-Platers and Melbourne Postcodes"
+              "name": "How to Compare Car Insurance in Victoria"
             },
             {
               "@type": "ListItem",
@@ -708,7 +708,7 @@
       <div class="section-head">
         <div class="section-head-copy">
           <h2>Insurance</h2>
-          <p>Newest first. Prices are dated in each guide.</p>
+          <p>Guides in this topic, with official sources linked.</p>
         </div>
       </div>
       <p class="note">General information only, not personal advice or a recommendation about any insurance product. Read the Product Disclosure Statement and Target Market Determination for any policy before you decide.</p>
@@ -717,32 +717,32 @@
         <article class="card">
           <a href="/articles/landlord-insurance-comparison.html">
             <span class="tag">Insurance</span>
-            <h3>Landlord Insurance Comparison: How to Compare Policies in Australia (2026)</h3>
-            <p class="excerpt">A plain-English landlord insurance comparison guide for Australian property investors: loss of rent, tenant damage, excesses, tax and what to check in a PDS.</p>
+            <h3>Landlord Insurance Comparison: How to Compare Policies in Australia</h3>
+            <p class="excerpt">A plain-English landlord insurance comparison guide for Australian property investors: loss of rent, tenant damage, excesses, tax and what to check in a Product Disclosure Statement.</p>
             <span class="meta">8 min read</span>
           </a>
         </article>
         <article class="card">
           <a href="/articles/health-insurance-comparison.html">
             <span class="tag">Insurance</span>
-            <h3>Health Insurance Comparison for Visa Holders and IT Workers in Australia (2026)</h3>
-            <p class="excerpt">Health insurance comparison for Australian visa holders and IT workers, checked 24 Nov 2026: OVHC vs residents&#x27; cover, LHC loading, MLS thresholds, rebates.</p>
+            <h3>Health Insurance Comparison for Visa Holders and IT Workers in Australia</h3>
+            <p class="excerpt">How to compare health insurance in Australia if you hold a visa or work in IT: Overseas Visitors Health Cover versus residents&#x27; cover, Lifetime Health Cover and the Medicare levy surcharge.</p>
             <span class="meta">8 min read</span>
           </a>
         </article>
         <article class="card">
           <a href="/articles/pet-insurance-comparison.html">
             <span class="tag">Insurance</span>
-            <h3>Pet Insurance Comparison for Australian Renters (2026): Cover Types, Waiting Periods and Real Out-of-Pocket Costs</h3>
-            <p class="excerpt">Pet insurance comparison for Australian renters, checked 23 Nov 2026: cover types, waiting periods, benefit limits, excesses and Victorian rental pet rules.</p>
+            <h3>Pet Insurance Comparison for Australian Renters: Cover Types, Waiting Periods and Out-of-Pocket Costs</h3>
+            <p class="excerpt">How Australian renters can compare pet insurance: cover types, waiting periods, benefit limits, excesses and rental pet rules, with official sources linked.</p>
             <span class="meta">8 min read</span>
           </a>
         </article>
         <article class="card">
           <a href="/articles/compare-car-insurance-victoria.html">
             <span class="tag">Insurance</span>
-            <h3>Compare Car Insurance in Victoria (2026): A Guide for Young Drivers, P-Platers and Melbourne Postcodes</h3>
-            <p class="excerpt">How to compare car insurance in Victoria in 2026: what your TAC charge covers, cover types, why age, P-plates and postcode matter, and how to read a PDS and TMD.</p>
+            <h3>How to Compare Car Insurance in Victoria</h3>
+            <p class="excerpt">How to compare car insurance in Victoria: what the TAC charge covers, types of cover, why age, P-plates and postcode matter, and how to read a PDS and Target Market Determination.</p>
             <span class="meta">8 min read</span>
           </a>
         </article>
@@ -761,7 +761,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>&copy; 2026 Plainly Sourced</p>
+      <p>&copy; <span class="copyright-year"></span> Plainly Sourced</p>
       <nav aria-label="Footer">
         <a href="/articles/">All guides</a>
         <a href="/about/">About</a>
@@ -771,5 +771,11 @@
       <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly IT Career AU.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var y = String(new Date().getFullYear());
+      document.querySelectorAll(".copyright-year").forEach(function (el) { el.textContent = y; });
+    })();
+  </script>
 </body>
 </html>

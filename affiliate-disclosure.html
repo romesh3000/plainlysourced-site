@@ -610,7 +610,7 @@
 
   <section class="section legal">
     <div class="wrap legal-inner">
-      <p class="updated">Last updated 27 November 2026</p>
+      <p class="updated">This is the current version of this page.</p>
       <p>Some links on Plainly Sourced are affiliate links. That means if you click a link and later buy a product, sign up, or complete another qualifying action, we may earn a commission. This does not cost you anything extra.</p>
 
       <h2>What this means for you</h2>
@@ -636,15 +636,21 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>&copy; 2026 Plainly Sourced</p>
+      <p>&copy; <span class="copyright-year"></span> Plainly Sourced</p>
       <nav aria-label="Footer">
         <a href="/articles/">All guides</a>
         <a href="/about/">About</a>
         <a href="/privacy/">Privacy</a>
         <a href="/affiliate-disclosure/">Affiliate disclosure</a>
       </nav>
-      <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly Plainly Sourced.</p>
+      <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly IT Career AU.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var y = String(new Date().getFullYear());
+      document.querySelectorAll(".copyright-year").forEach(function (el) { el.textContent = y; });
+    })();
+  </script>
 </body>
 </html>

@@ -82,7 +82,7 @@
               "@type": "ListItem",
               "position": 1,
               "url": "https://plainlysourced.com/articles/aws-certification-cost-australia.html",
-              "name": "AWS Certification Cost in Australia (2026): Every Exam Fee in AUD"
+              "name": "AWS Certification Cost in Australia: How to Check Exam Fees and Keep Spend Down"
             },
             {
               "@type": "ListItem",
@@ -681,7 +681,7 @@
     <div class="wrap">
       <p class="crumb"><a href="/">Home</a> &rsaquo; <a href="/articles/">All guides</a></p>
       <h1>IT careers</h1>
-      <p class="lead">Certification costs and visa guides for people building an IT career in Australia. This is where the site started.</p>
+      <p class="lead">How to check certification costs and visa rules for people building an IT career in Australia. This is where the site started.</p>
     </div>
   </section>
 
@@ -690,7 +690,7 @@
       <div class="section-head">
         <div class="section-head-copy">
           <h2>IT Careers</h2>
-          <p>Newest first. Prices are dated in each guide.</p>
+          <p>Guides in this topic, with official sources linked.</p>
         </div>
       </div>
       <!-- ARTICLES:START -->
@@ -698,8 +698,8 @@
         <article class="card">
           <a href="/articles/aws-certification-cost-australia.html">
             <span class="tag">IT Careers</span>
-            <h3>AWS Certification Cost in Australia (2026): Every Exam Fee in AUD</h3>
-            <p class="excerpt">AWS certification cost in Australia for 2026: official AUD exam fees by level, retake and renewal rules, the 50% voucher and how to keep your total spend down.</p>
+            <h3>AWS Certification Cost in Australia: How to Check Exam Fees and Keep Spend Down</h3>
+            <p class="excerpt">How to check official AWS certification exam fees in Australian dollars, including retakes, renewals, tax and discount vouchers, using AWS and Pearson VUE sources.</p>
             <span class="meta">7 min read</span>
           </a>
         </article>
@@ -707,7 +707,7 @@
           <a href="/articles/485-visa-it-jobs-australia.html">
             <span class="tag">IT Careers</span>
             <h3>IT Jobs on a 485 Visa in Australia: How to Land Your First Tech Role</h3>
-            <p class="excerpt">IT jobs on a 485 visa in Australia: what the Temporary Graduate visa lets you do, which tech roles are realistic, typical pay and how to stand out to employers.</p>
+            <p class="excerpt">IT jobs on a Temporary Graduate (485) visa in Australia: what the visa lets you do, which tech roles are realistic, how to use official pay data and how to stand out to employers.</p>
             <span class="meta">7 min read</span>
           </a>
         </article>
@@ -718,7 +718,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>&copy; 2026 Plainly Sourced</p>
+      <p>&copy; <span class="copyright-year"></span> Plainly Sourced</p>
       <nav aria-label="Footer">
         <a href="/articles/">All guides</a>
         <a href="/about/">About</a>
@@ -728,5 +728,11 @@
       <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly IT Career AU.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var y = String(new Date().getFullYear());
+      document.querySelectorAll(".copyright-year").forEach(function (el) { el.textContent = y; });
+    })();
+  </script>
 </body>
 </html>

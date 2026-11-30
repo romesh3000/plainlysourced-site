@@ -610,7 +610,7 @@
 
   <section class="section legal">
     <div class="wrap legal-inner">
-      <p class="updated">Last updated 28 November 2026</p>
+      <p class="updated">This is the current version of this policy.</p>
       <p>This privacy policy explains how Plainly Sourced (<a href="https://plainlysourced.com/">plainlysourced.com</a>) handles personal information. We are based in Australia and treat this policy as a guide to how we aim to meet our obligations under the <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles (APPs).</p>
 
       <h2>Who we are</h2>
@@ -653,7 +653,7 @@
       <p>If you are not satisfied with how we have handled your personal information or your request, please contact us first so we can try to fix it. You can also complain to the Office of the Australian Information Commissioner (OAIC). The OAIC provides information about privacy rights and how to make a complaint at <a href="https://www.oaic.gov.au/" rel="noopener">oaic.gov.au</a>.</p>
 
       <h2>Changes to this policy</h2>
-      <p>We may update this policy from time to time, for example if we add a newsletter, a new analytics tool, or other features that change how information is collected. The “Last updated” date at the top of this page will change when we do. The current version will always be available at <a href="https://plainlysourced.com/privacy/">plainlysourced.com/privacy/</a>.</p>
+      <p>We may update this policy if how we collect or handle information changes. The current version will always be available at <a href="https://plainlysourced.com/privacy/">plainlysourced.com/privacy/</a>.</p>
 
       <h2>Contact</h2>
       <p>Email <a href="mailto:privacy@plainlysourced.com">privacy@plainlysourced.com</a> for any privacy question, access or correction request, or complaint about this site.</p>
@@ -663,15 +663,21 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>&copy; 2026 Plainly Sourced</p>
+      <p>&copy; <span class="copyright-year"></span> Plainly Sourced</p>
       <nav aria-label="Footer">
         <a href="/articles/">All guides</a>
         <a href="/about/">About</a>
         <a href="/privacy/">Privacy</a>
         <a href="/affiliate-disclosure/">Affiliate disclosure</a>
       </nav>
-      <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly Plainly Sourced.</p>
+      <p class="footer-note">Some links on Plainly Sourced are affiliate links. We may earn a commission if you buy through them, at no extra cost to you. Our guides are general information only, not personal, financial, insurance or energy advice. Plainly Sourced was formerly IT Career AU.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var y = String(new Date().getFullYear());
+      document.querySelectorAll(".copyright-year").forEach(function (el) { el.textContent = y; });
+    })();
+  </script>
 </body>
 </html>

@@ -2,168 +2,160 @@
   "articles": [
     {
       "slug": "cheapest-electricity-provider-nsw",
-      "title": "Cheapest Electricity Provider in NSW? How to Find the Lowest Price on Your Network (2026–27)",
-      "description": "How to find the cheapest electricity in NSW for your network: 2026–27 DMO prices for Ausgrid, Endeavour and Essential, market offers and the Solar Sharer.",
+      "title": "How to Find a Lower Electricity Price on Your NSW Network",
+      "description": "How to find a lower electricity price in NSW for your network: how the Default Market Offer works, how to use Energy Made Easy, and what to check for solar or concession customers.",
       "category": "Energy & Power",
       "read_minutes": 7,
       "date": "2026-11-28"
     },
     {
       "slug": "esim-europe-australia",
-      "title": "Europe eSIM for Australians: Simbye, Airalo, Holafly and Roaming Compared (2026)",
-      "description": "Europe eSIM Australia guide: Simbye (with a +33 number), Airalo and Holafly prices next to Telstra, Optus and Vodafone roaming. Prices checked 27 Nov 2026.",
+      "title": "Europe eSIM for Australians: How to Compare Plans and Roaming",
+      "description": "How Australians can compare Europe travel eSIMs, including regional plans, with Telstra, Optus and Vodafone roaming.",
       "category": "Travel & eSIMs",
       "read_minutes": 7,
       "date": "2026-11-27"
     },
     {
       "slug": "esim-usa-australia",
-      "title": "USA eSIM for Australians: Simbye, Airalo, Holafly and Roaming Compared (2026)",
-      "description": "USA eSIM for Australians: Simbye, Airalo and Holafly prices next to Telstra, Optus and Vodafone roaming, plus setup and SMS tips. Prices checked 27 Nov 2026.",
+      "title": "USA eSIM for Australians: How to Compare Plans and Roaming",
+      "description": "How Australians can compare USA travel eSIMs and Telstra, Optus and Vodafone roaming, including setup, SMS and whether you need a local number.",
       "category": "Travel & eSIMs",
       "read_minutes": 7,
       "date": "2026-11-27"
     },
     {
       "slug": "esim-thailand-australia",
-      "title": "Thailand eSIM for Australians: Simbye, Airalo, Holafly and Roaming Compared (2026)",
-      "description": "Thailand eSIM Australia guide: Simbye, Airalo and Holafly prices next to Telstra, Optus and Vodafone roaming, plus setup and SMS tips. Prices checked 27 Nov 2026.",
+      "title": "Thailand eSIM for Australians: How to Compare Plans and Roaming",
+      "description": "How Australians can compare Thailand travel eSIMs and Telstra, Optus and Vodafone roaming, including setup and keeping an Australian number for SMS.",
       "category": "Travel & eSIMs",
       "read_minutes": 8,
       "date": "2026-11-27"
     },
     {
       "slug": "esim-new-zealand-australia",
-      "title": "NZ eSIM for Australians: Simbye, Airalo, Holafly and Roaming Compared (2026)",
-      "description": "NZ eSIM Australia guide: Simbye, Airalo and Holafly prices next to Telstra, Optus and Vodafone roaming in New Zealand, plus coverage gaps. Prices checked 27 Nov 2026.",
+      "title": "New Zealand eSIM for Australians: How to Compare Plans and Roaming",
+      "description": "How Australians can compare New Zealand travel eSIMs with Telstra, Optus and Vodafone roaming, including coverage outside the main cities.",
       "category": "Travel & eSIMs",
       "read_minutes": 7,
       "date": "2026-11-27"
     },
     {
       "slug": "solar-sharer-offer",
-      "title": "Solar Sharer Offer 2026: How the 3 Free Midday Hours Work and Who They Suit",
-      "description": "Solar Sharer Offer explained: 3 free hours of power a day in NSW, SA and SE Qld, who's eligible, the catches, and when a solar or battery plan may suit better.",
+      "title": "The Solar Sharer Offer: How Free Midday Hours Work and Who They May Suit",
+      "description": "How the Solar Sharer Offer works: a free midday electricity window in some regions, who may be eligible, the catches, and when a solar or battery plan may suit better.",
       "category": "Energy & Power",
       "read_minutes": 9,
       "date": "2026-11-27"
     },
     {
       "slug": "esim-bali-japan-travel",
-      "title": "eSIM for Bali and Japan: What Australians Pay for Data Overseas",
-      "description": "Compare what Australians pay for data in Bali and Japan: Simbye, Airalo, Holafly and carrier roaming, plus IMEI and setup. Prices checked 26 Nov 2026.",
+      "title": "eSIM for Bali and Japan: How Australians Can Compare Travel Data Options",
+      "description": "How Australians can compare travel eSIMs and carrier roaming for Bali and Japan, including setup, coverage and keeping an Australian number for SMS.",
       "category": "Travel & eSIMs",
       "read_minutes": 8,
       "date": "2026-11-26"
     },
     {
-      "slug": "bluetti-black-friday-australia",
-      "title": "BLUETTI Black Friday 2026 Australia: Deals on Power Stations and Solar Generators",
-      "description": "BLUETTI Australia Black Friday 2026 deals compared across six power stations and solar kits, with regular and sale prices checked 26 Nov 2026.",
-      "category": "Energy & Power",
-      "read_minutes": 7,
-      "date": "2026-11-26"
-    },
-    {
       "slug": "cheap-prepaid-sim-australia",
-      "title": "Low-Cost Prepaid SIM Plans in Australia 2026: Lyca Mobile vs Others",
-      "description": "Compare low-cost Australian prepaid SIM plans in 2026: Lyca Mobile vs Boost, amaysim, ALDI Mobile, felix and Everyday Mobile on price, 5G, data and coverage.",
+      "title": "How to Compare Low-Cost Prepaid SIM Plans in Australia",
+      "description": "How to compare low-cost Australian prepaid SIM plans, including Lyca Mobile, Boost, amaysim, ALDI Mobile, felix and Everyday Mobile, by looking at ongoing price, data, coverage and the fine print.",
       "category": "Tech & Mobile",
       "read_minutes": 8,
       "date": "2026-11-26"
     },
     {
       "slug": "landlord-insurance-comparison",
-      "title": "Landlord Insurance Comparison: How to Compare Policies in Australia (2026)",
-      "description": "A plain-English landlord insurance comparison guide for Australian property investors: loss of rent, tenant damage, excesses, tax and what to check in a PDS.",
+      "title": "Landlord Insurance Comparison: How to Compare Policies in Australia",
+      "description": "A plain-English landlord insurance comparison guide for Australian property investors: loss of rent, tenant damage, excesses, tax and what to check in a Product Disclosure Statement.",
       "category": "Insurance",
       "read_minutes": 8,
       "date": "2026-11-26"
     },
     {
       "slug": "switch-electricity-provider",
-      "title": "How to Switch Electricity Provider in Australia (2026): Exit Fees, Your Bill and Solar",
-      "description": "How to switch electricity provider in Australia: exit fee rules, the 10-day cooling-off period, best offer messages on bills and tips for solar owners.",
+      "title": "How to Switch Electricity Provider in Australia: Exit Fees, Your Bill and Solar",
+      "description": "How to switch electricity provider in Australia, including exit fees, the cooling-off period, better-offer messages on bills and what solar customers should check.",
       "category": "Energy & Power",
       "read_minutes": 8,
       "date": "2026-11-25"
     },
     {
       "slug": "health-insurance-comparison",
-      "title": "Health Insurance Comparison for Visa Holders and IT Workers in Australia (2026)",
-      "description": "Health insurance comparison for Australian visa holders and IT workers, checked 24 Nov 2026: OVHC vs residents' cover, LHC loading, MLS thresholds, rebates.",
+      "title": "Health Insurance Comparison for Visa Holders and IT Workers in Australia",
+      "description": "How to compare health insurance in Australia if you hold a visa or work in IT: Overseas Visitors Health Cover versus residents' cover, Lifetime Health Cover and the Medicare levy surcharge.",
       "category": "Insurance",
       "read_minutes": 8,
       "date": "2026-11-24"
     },
     {
       "slug": "pet-insurance-comparison",
-      "title": "Pet Insurance Comparison for Australian Renters (2026): Cover Types, Waiting Periods and Real Out-of-Pocket Costs",
-      "description": "Pet insurance comparison for Australian renters, checked 23 Nov 2026: cover types, waiting periods, benefit limits, excesses and Victorian rental pet rules.",
+      "title": "Pet Insurance Comparison for Australian Renters: Cover Types, Waiting Periods and Out-of-Pocket Costs",
+      "description": "How Australian renters can compare pet insurance: cover types, waiting periods, benefit limits, excesses and rental pet rules, with official sources linked.",
       "category": "Insurance",
       "read_minutes": 8,
       "date": "2026-11-23"
     },
     {
       "slug": "travel-esim-australia",
-      "title": "Travel eSIMs for Australians 2026: Costs, Coverage and How to Avoid Roaming Fees",
-      "description": "Compare travel eSIM prices from Simbye, Airalo and Holafly with Telstra, Optus and Vodafone roaming for Bali, Japan, Thailand, the USA, NZ, UK and Europe.",
+      "title": "Travel eSIMs for Australians: How to Compare Coverage and Avoid Roaming Fees",
+      "description": "How to compare travel eSIMs from Simbye, Airalo and Holafly with Telstra, Optus and Vodafone roaming for Bali, Japan, Thailand, the USA, New Zealand, the UK and Europe.",
       "category": "Travel & eSIMs",
       "read_minutes": 8,
       "date": "2026-11-22"
     },
     {
       "slug": "marley-spoon-review-australia",
-      "title": "Marley Spoon Australia Review 2026: Plans, Per-Serve Cost, Delivery Areas and How It Compares",
-      "description": "Marley Spoon Australia plans and per-serve prices checked 22 Nov 2026, with delivery fees, areas, skip rules and a Dinnerly and HelloFresh comparison.",
+      "title": "Marley Spoon Australia: How to Compare Plans, Delivery and Alternatives",
+      "description": "How to compare Marley Spoon Australia plans: per-serve prices, delivery fees, delivery areas, skip and cancel rules, and how to line it up against Dinnerly and HelloFresh.",
       "category": "Food & Lifestyle",
       "read_minutes": 8,
       "date": "2026-11-22"
     },
     {
       "slug": "bluetti-power-station-australia",
-      "title": "BLUETTI Power Stations in Australia: Which Model for Camping, Blackouts or Solar? (2026)",
-      "description": "BLUETTI power stations in Australia compared for camping, blackouts and solar: AU prices, Wh, watts, weight and warranty checked on 22 November 2026.",
+      "title": "BLUETTI Power Stations in Australia: How to Choose a Model for Camping, Blackouts or Solar",
+      "description": "How to choose a BLUETTI power station in Australia for camping, blackouts or solar, by comparing capacity, output, weight, warranty and current prices on the official store.",
       "category": "Energy & Power",
       "read_minutes": 8,
       "date": "2026-11-22"
     },
     {
       "slug": "portable-power-station-vs-solar-battery",
-      "title": "Portable Power Station vs Solar Battery: Which Fits Your Australian Home? (2026)",
-      "description": "Portable power station vs solar battery in Australia: capacity, cost, safety and rebate eligibility compared, with BLUETTI specs checked as at 21 Nov 2026.",
+      "title": "Portable Power Station vs Solar Battery: Which Fits Your Australian Home?",
+      "description": "How to compare a portable power station with a fixed solar battery in Australia, including capacity, safety, rebate eligibility and when each option may suit.",
       "category": "Energy & Power",
       "read_minutes": 8,
       "date": "2026-11-21"
     },
     {
       "slug": "lyca-mobile-plans",
-      "title": "Lyca Mobile Plans in Australia: Prices, Data and the Fine Print (November 2026)",
-      "description": "Every Lyca Mobile plan in Australia compared (prices checked 27 Nov 2026): intro vs ongoing price, data after the promo, rollover, network and the fine print to check before you buy.",
+      "title": "Lyca Mobile Plans in Australia: How to Read the Price, Data and Fine Print",
+      "description": "How to compare Lyca Mobile plans in Australia: introductory versus ongoing prices, data after a promo ends, rollover, coverage and the Critical Information Summary.",
       "category": "Tech & Mobile",
       "read_minutes": 8,
       "date": "2026-11-21"
     },
     {
       "slug": "refurbished-laptops-for-students",
-      "title": "Refurbished Laptops for Students in Australia: A Practical Guide for IT Students (2026)",
-      "description": "Buying a refurbished laptop for IT study in Australia? Specs to check, Back Market's warranty and student discount, and your consumer rights as at 21 Nov 2026.",
+      "title": "Refurbished Laptops for Students in Australia: A Practical Buying Guide",
+      "description": "How IT students in Australia can buy a refurbished laptop: specs to check, warranty and grading, and your consumer rights under the Australian Consumer Law.",
       "category": "Tech & Mobile",
       "read_minutes": 7,
       "date": "2026-11-21"
     },
     {
       "slug": "solar-battery-rebate-calculator",
-      "title": "How to Estimate Your Solar Battery Rebate in Australia Before the 1 January 2027 Rate Drop",
-      "description": "Estimate your Cheaper Home Batteries rebate: the STC formula, worked examples by battery size, the 1 Jan 2027 step-down and state top-ups in NSW and WA.",
+      "title": "How to Estimate Your Solar Battery Rebate in Australia",
+      "description": "How to estimate a Cheaper Home Batteries rebate in Australia: the official STC formula, how to use the REC Registry calculator, and where to check state top-ups.",
       "category": "Energy & Power",
       "read_minutes": 8,
       "date": "2026-11-18"
     },
     {
       "slug": "aws-certification-cost-australia",
-      "title": "AWS Certification Cost in Australia (2026): Every Exam Fee in AUD",
-      "description": "AWS certification cost in Australia for 2026: official AUD exam fees by level, retake and renewal rules, the 50% voucher and how to keep your total spend down.",
+      "title": "AWS Certification Cost in Australia: How to Check Exam Fees and Keep Spend Down",
+      "description": "How to check official AWS certification exam fees in Australian dollars, including retakes, renewals, tax and discount vouchers, using AWS and Pearson VUE sources.",
       "category": "IT Careers",
       "read_minutes": 7,
       "date": "2026-11-18"
@@ -179,7 +171,7 @@
     {
       "slug": "compare-electricity-plans-solar-battery",
       "title": "How to Compare Electricity Plans With Solar and a Battery in Australia",
-      "description": "Compare electricity plans with solar and a battery in Australia: official comparison sites, feed-in tariffs, the free midday Solar Sharer Offer and VPP terms.",
+      "description": "How to compare electricity plans when you have solar and a battery in Australia, using official comparison sites, feed-in tariffs, free midday offers and virtual power plant terms.",
       "category": "Energy & Power",
       "read_minutes": 7,
       "date": "2026-11-18"
@@ -187,15 +179,15 @@
     {
       "slug": "485-visa-it-jobs-australia",
       "title": "IT Jobs on a 485 Visa in Australia: How to Land Your First Tech Role",
-      "description": "IT jobs on a 485 visa in Australia: what the Temporary Graduate visa lets you do, which tech roles are realistic, typical pay and how to stand out to employers.",
+      "description": "IT jobs on a Temporary Graduate (485) visa in Australia: what the visa lets you do, which tech roles are realistic, how to use official pay data and how to stand out to employers.",
       "category": "IT Careers",
       "read_minutes": 7,
       "date": "2026-11-18"
     },
     {
       "slug": "compare-car-insurance-victoria",
-      "title": "Compare Car Insurance in Victoria (2026): A Guide for Young Drivers, P-Platers and Melbourne Postcodes",
-      "description": "How to compare car insurance in Victoria in 2026: what your TAC charge covers, cover types, why age, P-plates and postcode matter, and how to read a PDS and TMD.",
+      "title": "How to Compare Car Insurance in Victoria",
+      "description": "How to compare car insurance in Victoria: what the TAC charge covers, types of cover, why age, P-plates and postcode matter, and how to read a PDS and Target Market Determination.",
       "category": "Insurance",
       "read_minutes": 8,
       "date": "2026-11-19"
