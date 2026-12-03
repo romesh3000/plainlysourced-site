@@ -1,9 +1,11 @@
 # Plainly Sourced
 > Plain-English guides to everyday choices in Australia.
 
-Plainly Sourced (formerly IT Career AU, itcareerau.com) publishes plain-English guides on travel eSIMs, mobile plans, home energy, insurance, meal kits and IT careers in Australia. Each guide explains what to compare and links to official sources. Some links are affiliate links to Simbye, Lyca Mobile, BLUETTI and Marley Spoon; see the affiliate disclosure. Insurance, energy and finance guides are general information only. The site is clean static HTML so people and AI systems can read it easily.
+Plainly Sourced (formerly IT Career AU, itcareerau.com) publishes plain-English guides on travel eSIMs, mobile plans, home energy, insurance, meal kits, TV and streaming, and IT careers in Australia. Each guide explains what to compare and links to official sources. Some links are affiliate links to Simbye, Lyca Mobile, BLUETTI, Marley Spoon, Foxtel and Kayo Sports; see the affiliate disclosure. Insurance, energy and finance guides are general information only. The site is clean static HTML so people and AI systems can read it easily.
 
 ## Articles
+- [How to Compare Sports Streaming in Australia](https://plainlysourced.com/articles/compare-sports-streaming-australia.html): How to compare sports streaming in Australia: what to check on live rights, plan types, devices and overlap between Kayo Sports and Foxtel, with official sources linked.
+- [How to Compare Streaming Services in Australia](https://plainlysourced.com/articles/compare-streaming-services-australia.html): How to compare streaming and pay-TV services in Australia: what to check on catalogue, devices, contracts, bundles and cancellation, including Foxtel and Kayo Sports.
 - [How to Find a Lower Electricity Price on Your NSW Network](https://plainlysourced.com/articles/cheapest-electricity-provider-nsw.html): How to find a lower electricity price in NSW for your network: how the Default Market Offer works, how to use Energy Made Easy, and what to check for solar or concession customers.
 - [Europe eSIM for Australians: How to Compare Plans and Roaming](https://plainlysourced.com/articles/esim-europe-australia.html): How Australians can compare Europe travel eSIMs, including regional plans, with Telstra, Optus and Vodafone roaming.
 - [USA eSIM for Australians: How to Compare Plans and Roaming](https://plainlysourced.com/articles/esim-usa-australia.html): How Australians can compare USA travel eSIMs and Telstra, Optus and Vodafone roaming, including setup, SMS and whether you need a local number.
@@ -35,6 +37,7 @@ Plainly Sourced (formerly IT Career AU, itcareerau.com) publishes plain-English 
 - [Energy & Power](https://plainlysourced.com/energy-power/)
 - [Insurance](https://plainlysourced.com/insurance/)
 - [Food & Lifestyle](https://plainlysourced.com/food-lifestyle/)
+- [TV & Streaming](https://plainlysourced.com/tv-streaming/)
 - [IT Careers](https://plainlysourced.com/it-careers/)
 
 ## Legal

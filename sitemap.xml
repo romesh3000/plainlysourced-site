@@ -51,9 +51,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://plainlysourced.com/tv-streaming/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://plainlysourced.com/it-careers/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://plainlysourced.com/articles/compare-sports-streaming-australia.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://plainlysourced.com/articles/compare-streaming-services-australia.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://plainlysourced.com/articles/cheapest-electricity-provider-nsw.html</loc>

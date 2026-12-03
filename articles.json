@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "slug": "compare-sports-streaming-australia",
+      "title": "How to Compare Sports Streaming in Australia",
+      "description": "How to compare sports streaming in Australia: what to check on live rights, plan types, devices and overlap between Kayo Sports and Foxtel, with official sources linked.",
+      "category": "TV & Streaming",
+      "read_minutes": 8,
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "compare-streaming-services-australia",
+      "title": "How to Compare Streaming Services in Australia",
+      "description": "How to compare streaming and pay-TV services in Australia: what to check on catalogue, devices, contracts, bundles and cancellation, including Foxtel and Kayo Sports.",
+      "category": "TV & Streaming",
+      "read_minutes": 9,
+      "date": "2026-12-03"
+    },
+    {
       "slug": "cheapest-electricity-provider-nsw",
       "title": "How to Find a Lower Electricity Price on Your NSW Network",
       "description": "How to find a lower electricity price in NSW for your network: how the Default Market Offer works, how to use Energy Made Easy, and what to check for solar or concession customers.",
